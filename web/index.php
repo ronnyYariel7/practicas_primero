@@ -28,10 +28,16 @@ $barra=[
      [
         "TEXTO"=> "Relación 7",
         "ENLACE"=> "/aplicacion\plantilla/relacion7/index.php"
+    ],
+    [
+        "TEXTO"=> "peruebas",
+        "ENLACE"=> "/aplicacion/pruebaBSD.php"
     ]
     
     
 ];
+
+
 
 
 $usuario=getenv("MYSQL_USER");
